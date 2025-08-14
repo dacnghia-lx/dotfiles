@@ -1,0 +1,55 @@
+// Viết chương trình dưới dạng hàm thực hiện các chức năng sau:
+// Nhập ma trận gồm mxn phần tử có kiểu thực vào bộ nhớ động.
+// Hiển thị ma trận vừa nhập ra màn hình theo dạng bảng.
+// Tính trung bình cộng các phần tử của ma trận
+// Tìm giá trị âm lớn nhất trên hàng 0 của ma trận.
+// Ghi vào tệp matranthuc.txt các phần tử trong ma trận. Đọc dữ liệu từ tệp ra màn hình.
+// Chương trình chính gọi thực hiện các hàm trên.
+
+#include <stdio.h>
+#include <stdlib.h>
+
+void nhap(int m, int n, float* a){
+    for (int i = 0; i < m; i++){
+        for (int j = 0; j < n; j++){
+            printf("Nhap a[%d][%d]: ", i, j);
+            scanf("%f", &a[i * m + j]);
+        }
+    }
+}
+
+void xuat(int m, int n, float* a){
+    for (int i = 0; i < m; i++){
+        for (int j = 0; j < n; j++){
+            printf("%.2f    ", a[i * m + j]);
+        }
+        printf("\n");
+    }
+}
+
+int main(){
+    int m;
+    int n;
+    do
+    {
+        printf("Nhap m: ");
+        scanf("%d", &m);
+    } while (m <= 0);
+    do
+    {
+        printf("Nhap n: ");
+        scanf("%d", &n);
+    } while (n <= 0);
+
+    float* a = (float*)malloc(m * n * sizeof(float));
+    if(a == NULL){
+        printf("\nKhong the cap phat bo nho.");
+        return 1;
+    }
+
+    nhap(m, n, a);
+    xuat(m, n, a);
+
+    free(a);
+    return 0;
+}

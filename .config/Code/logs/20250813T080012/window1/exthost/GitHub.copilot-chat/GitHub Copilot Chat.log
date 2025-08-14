@@ -1,0 +1,41 @@
+2025-08-13 08:00:24.777 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-08-13 08:00:24.777 [info] Using the Electron fetcher.
+2025-08-13 08:00:24.777 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-08-13 08:00:24.777 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-08-13 08:00:24.777 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-08-13 08:00:25.302 [error] Error fetching available embedding types: Error: net::ERR_INTERNET_DISCONNECTED
+2025-08-13 08:00:25.894 [info] Logged in as dacnghia-lx
+2025-08-13 08:00:25.901 [error] Error fetching available embedding types: Error: net::ERR_INTERNET_DISCONNECTED
+2025-08-13 08:00:25.921 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10635)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28): Failed to get copilot token
+2025-08-13 08:00:25.921 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:00:25.921 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2025-08-13 08:00:25.921 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10635)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-13 08:00:25.922 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2025-08-13 08:00:25.922 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10635)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-13 08:00:25.924 [info] activationBlocker from 'languageModelAccess' took for 3184ms
+2025-08-13 08:01:36.227 [info] Logged in as dacnghia-lx
+2025-08-13 08:01:36.230 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:01:58.573 [info] Logged in as dacnghia-lx
+2025-08-13 08:01:58.575 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:02:29.189 [info] Logged in as dacnghia-lx
+2025-08-13 08:02:29.191 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:03:08.497 [info] Logged in as dacnghia-lx
+2025-08-13 08:03:08.500 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:03:09.480 [info] Logged in as dacnghia-lx
+2025-08-13 08:03:09.483 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:03:10.374 [info] Logged in as dacnghia-lx
+2025-08-13 08:03:10.377 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:03:39.386 [info] Logged in as dacnghia-lx
+2025-08-13 08:03:39.389 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:03:45.606 [info] Logged in as dacnghia-lx
+2025-08-13 08:03:45.621 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:04:45.629 [info] Logged in as dacnghia-lx
+2025-08-13 08:04:45.632 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"
+2025-08-13 08:06:52.608 [info] Logged in as dacnghia-lx
+2025-08-13 08:06:52.611 [error] GitHub Copilot could not connect to server. Extension activation failed: "net::ERR_INTERNET_DISCONNECTED"

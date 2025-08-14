@@ -1,0 +1,5 @@
+2025-08-13 07:24:56.953 [info] Revived process, old id 7d2a31c9655e760ed3202762e827d420-2 -> new id 1
+2025-08-13 07:24:57.123 [info] Expanding terminal instance, old id 7d2a31c9655e760ed3202762e827d420-2 -> new id 1
+2025-08-13 07:24:57.475 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2025-08-13 07:24:57.475 [info] Persistent process reconnection "1"
+2025-08-13 07:24:57.529 [info] Persistent process "1": Replaying 858 chars and 1 size events

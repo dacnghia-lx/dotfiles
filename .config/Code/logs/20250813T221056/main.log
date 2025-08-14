@@ -1,0 +1,13 @@
+2025-08-13 22:10:57.011 [info] update#setState idle
+2025-08-13 22:11:27.007 [info] update#setState checking for updates
+2025-08-13 22:12:55.683 [error] #1: https://update.code.visualstudio.com/api/update/linux-x64/stable/488a1f239235055e34e673291fb8d8c810886f81 - error undefined net::ERR_NAME_NOT_RESOLVED
+2025-08-13 22:12:55.684 [error] update#isLatestVersion(): failed to check for updates
+2025-08-13 22:12:55.684 [error] Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-13 22:12:55.685 [error] #2: https://update.code.visualstudio.com/api/update/linux-x64/stable/488a1f239235055e34e673291fb8d8c810886f81?bg=true - error undefined net::ERR_NAME_NOT_RESOLVED
+2025-08-13 22:12:55.685 [error] Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-13 22:12:55.685 [info] update#setState idle
+2025-08-13 22:14:17.958 [info] Extension host with pid 8870 exited with code: 0, signal: unknown.

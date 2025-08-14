@@ -1,0 +1,28 @@
+2025-08-12 18:00:00.523 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-08-12 18:00:00.523 [info] Using the Electron fetcher.
+2025-08-12 18:00:00.523 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-08-12 18:00:00.523 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-08-12 18:00:00.523 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-08-12 18:00:00.542 [info] Logged in as dacnghia-lx
+2025-08-12 18:00:01.877 [info] Got Copilot token for dacnghia-lx
+2025-08-12 18:00:01.887 [info] activationBlocker from 'languageModelAccess' took for 1818ms
+2025-08-12 18:00:01.928 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-08-12 18:00:01.928 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-08-12 18:00:01.944 [info] Registering default platform agent...
+2025-08-12 18:00:01.945 [info] activationBlocker from 'conversationFeature' took for 1878ms
+2025-08-12 18:00:01.964 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-08-12 18:00:02.639 [info] Fetched model metadata in 752ms ff9b98d2-40e0-4182-b908-5fe6946a4230
+2025-08-12 18:00:41.626 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-08-12 18:00:41.626 [info] Using the Electron fetcher.
+2025-08-12 18:00:41.626 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-08-12 18:00:41.626 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-08-12 18:00:41.626 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-08-12 18:00:41.902 [info] Logged in as dacnghia-lx
+2025-08-12 18:00:43.159 [info] Got Copilot token for dacnghia-lx
+2025-08-12 18:00:43.166 [info] activationBlocker from 'languageModelAccess' took for 1672ms
+2025-08-12 18:00:43.188 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-08-12 18:00:43.188 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-08-12 18:00:43.199 [info] Registering default platform agent...
+2025-08-12 18:00:43.199 [info] activationBlocker from 'conversationFeature' took for 1709ms
+2025-08-12 18:00:43.216 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-08-12 18:00:43.471 [info] Fetched model metadata in 306ms d5acb629-1234-44a2-b5f1-f067ffb87162

@@ -1,0 +1,23 @@
+2025-08-12 07:52:07.067 [info] update#setState idle
+2025-08-12 07:52:09.469 [error] #1: https://update.code.visualstudio.com/api/update/linux-x64/stable/488a1f239235055e34e673291fb8d8c810886f81 - error undefined net::ERR_INTERNET_DISCONNECTED
+2025-08-12 07:52:09.473 [error] update#isLatestVersion(): failed to check for updates
+2025-08-12 07:52:09.476 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-12 07:52:10.411 [error] #2: https://update.code.visualstudio.com/api/update/linux-x64/stable/488a1f239235055e34e673291fb8d8c810886f81 - error undefined net::ERR_INTERNET_DISCONNECTED
+2025-08-12 07:52:10.411 [error] update#isLatestVersion(): failed to check for updates
+2025-08-12 07:52:10.411 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-12 07:52:37.062 [info] update#setState checking for updates
+2025-08-12 07:52:37.067 [error] #3: https://update.code.visualstudio.com/api/update/linux-x64/stable/488a1f239235055e34e673291fb8d8c810886f81?bg=true - error undefined net::ERR_INTERNET_DISCONNECTED
+2025-08-12 07:52:37.067 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-08-12 07:52:37.067 [info] update#setState idle
+2025-08-12 07:56:09.421 [error] [sudo-prompt] received stderr: Error executing command as another user: No authentication agent found.
+
+2025-08-12 07:56:12.148 [error] [sudo-prompt] received stderr: Error executing command as another user: No authentication agent found.
+
+2025-08-12 08:02:43.120 [info] Extension host with pid 2508 exited with code: 0, signal: unknown.
+2025-08-12 08:02:43.138 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 2531]: crashed with code 15 and reason 'killed'

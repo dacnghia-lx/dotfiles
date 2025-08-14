@@ -1,0 +1,16 @@
+2025-08-13 22:26:16.021 [info] (Client) Pylance client (2025.7.1) started with python extension (2025.10.1)
+2025-08-13 22:26:16.829 [info] (75794) Server root directory: file:///home/nghia/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist
+2025-08-13 22:26:16.829 [info] (75794) Pylance language server 2025.7.1 (pyright version 1.1.403, commit 8b02aa84) starting
+2025-08-13 22:26:16.862 [info] (75794) Starting service instance "<default>" for workspace ""
+2025-08-13 22:26:16.931 [info] (75794) Setting environmentName for service "<default>": "3.6.15 (global)"
+2025-08-13 22:26:16.931 [info] (75794) Setting pythonPath for service "<default>": "/home/nghia/.pyenv/versions/3.6.15/bin/python"
+2025-08-13 22:26:16.931 [info] (75794) No include entries specified; assuming /<default workspace root>
+2025-08-13 22:26:16.932 [info] (75794) Auto-excluding **/node_modules
+2025-08-13 22:26:16.932 [info] (75794) Auto-excluding **/__pycache__
+2025-08-13 22:26:16.932 [info] (75794) Auto-excluding **/.*
+2025-08-13 22:26:16.982 [info] (75794) Assuming Python version 3.6.15.final.0
+2025-08-13 22:26:17.077 [error] (75794) File or directory "/<default workspace root>" does not exist.
+2025-08-13 22:26:17.077 [info] (75794) No source files found.
+2025-08-13 22:26:17.106 [info] (75794) Settings have not changed. Skipping update.
+2025-08-13 22:26:17.506 [info] (75794) BG: Priority queue background worker(2) root directory: file:///home/nghia/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist
+2025-08-13 22:26:17.509 [info] (75794) BG: Priority queue background worker(2) started

@@ -1,0 +1,21 @@
+2025-08-12 18:00:01.023 [info] (Client) Pylance client (2025.7.1) started with python extension (2025.10.1)
+2025-08-12 18:00:01.302 [info] (449294) Server root directory: file:///home/nghia/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist
+2025-08-12 18:00:01.302 [info] (449294) Pylance language server 2025.7.1 (pyright version 1.1.403, commit 8b02aa84) starting
+2025-08-12 18:00:01.320 [info] (449294) Starting service instance "bin" for workspace "/home/nghia/bin"
+2025-08-12 18:00:01.379 [info] (449294) Starting Mcp server id:5557 ...
+2025-08-12 18:00:01.403 [info] (449294) Setting environmentName for service "bin": "3.6.15 (global)"
+2025-08-12 18:00:01.403 [info] (449294) Setting pythonPath for service "bin": "/home/nghia/.pyenv/versions/3.6.15/bin/python"
+2025-08-12 18:00:01.403 [info] (449294) No include entries specified; assuming /home/nghia/bin
+2025-08-12 18:00:01.403 [info] (449294) Auto-excluding **/node_modules
+2025-08-12 18:00:01.403 [info] (449294) Auto-excluding **/__pycache__
+2025-08-12 18:00:01.403 [info] (449294) Auto-excluding **/.*
+2025-08-12 18:00:01.428 [info] (449294) Assuming Python version 3.6.15.final.0
+2025-08-12 18:00:01.468 [info] (449294) Found 1 source file
+2025-08-12 18:00:01.471 [info] (449294) Settings have not changed. Skipping update.
+2025-08-12 18:00:02.092 [info] (449294) BG: Indexer background runner(3) root directory: file:///home/nghia/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist (index)
+2025-08-12 18:00:02.092 [info] (449294) BG: Indexing(3) started
+2025-08-12 18:00:02.111 [info] (449294) BG: Priority queue background worker(2) root directory: file:///home/nghia/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist
+2025-08-12 18:00:02.112 [info] (449294) BG: Priority queue background worker(2) started
+2025-08-12 18:00:02.355 [info] (449294) BG: scanned(3) 14 files over 1 exec env
+2025-08-12 18:00:02.480 [info] (449294) BG: indexed(3) 14 files over 1 exec env
+2025-08-12 18:00:02.490 [info] (449294) BG: Indexing finished(3).

@@ -1,0 +1,9 @@
+[2025-08-13T02:50:43.964Z] [INFO]: Launching Oracle Java SE Language Server with default system JDK and userdir /home/nghia/.config/Code/User/workspaceStorage/7d2a31c9655e760ed3202762e827d420/Oracle.oracle-java/userdir
+[2025-08-13T02:50:43.983Z] [INFO]: Language Client: Starting
+[2025-08-13T02:50:43.984Z] [INFO]: LSP server launching: 225326
+[2025-08-13T02:50:43.984Z] [INFO]: LSP server user directory: /home/nghia/.config/Code/User/workspaceStorage/7d2a31c9655e760ed3202762e827d420/Oracle.oracle-java/userdir
+[2025-08-13T02:50:57.919Z] [INFO]: Language Client: Ready
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (jar:file:/home/nghia/.vscode/extensions/oracle.oracle-java-24.0.0/nbcode/java/maven/lib/guava-33.2.1-jre.jar!/)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release

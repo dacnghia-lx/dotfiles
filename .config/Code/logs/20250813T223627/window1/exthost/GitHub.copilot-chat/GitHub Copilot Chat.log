@@ -1,0 +1,6 @@
+2025-08-13 22:36:31.440 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-08-13 22:36:31.440 [info] Using the Electron fetcher.
+2025-08-13 22:36:31.440 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-08-13 22:36:31.440 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-08-13 22:36:31.440 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-08-13 22:36:31.451 [info] Logged in as dacnghia-lx

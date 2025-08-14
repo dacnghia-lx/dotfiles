@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "requesterUsername": "dacnghia-lx",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/160333550",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "14ae6c07-9dd6-4a38-9a87-348198e28fab",
+  "creationDate": 1753963249589,
+  "isImported": false,
+  "lastMessageDate": 1753963249589
+}

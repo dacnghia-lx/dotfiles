@@ -1,0 +1,19 @@
+2025-08-13 08:00:22.615 [info] [main] Log level: Info
+2025-08-13 08:00:22.615 [info] [main] Validating found git in: "git"
+2025-08-13 08:00:22.615 [info] [main] Using git "2.50.1" from "git"
+2025-08-13 08:00:22.615 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-13 08:00:22.615 [info] > git rev-parse --show-toplevel [20ms]
+2025-08-13 08:00:22.615 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-13 08:00:22.615 [info] > git rev-parse --show-toplevel [150ms]
+2025-08-13 08:00:22.615 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-13 08:00:22.615 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-13 08:00:22.637 [info] > git rev-parse --show-toplevel [6661ms]
+2025-08-13 08:00:22.637 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-13 08:00:22.798 [info] > git rev-parse --show-toplevel [34ms]
+2025-08-13 08:00:22.798 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-13 08:00:23.290 [info] > git rev-parse --show-toplevel [467ms]
+2025-08-13 08:00:23.290 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-13 08:00:24.625 [info] > git rev-parse --show-toplevel [1317ms]
+2025-08-13 08:00:24.625 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-13 08:03:48.200 [info] > git rev-parse --show-toplevel [4ms]
+2025-08-13 08:03:48.200 [info] fatal: not a git repository (or any of the parent directories): .git

@@ -1,0 +1,9 @@
+2025/08/12-19:43:41.835 d7e4c Reusing MANIFEST /home/nghia/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/08/12-19:43:41.838 d7e4c Recovering log #120
+2025/08/12-19:43:41.838 d7e4c Reusing old log /home/nghia/.config/discord/Local Storage/leveldb/000120.log 
+2025/08/12-19:44:42.722 d7e4d Level-0 table #124: started
+2025/08/12-19:44:42.787 d7e4d Level-0 table #124: 20042 bytes OK
+2025/08/12-19:44:42.790 d7e4d Delete type=0 #120
+2025/08/12-19:47:56.972 d7e4c Level-0 table #126: started
+2025/08/12-19:47:57.048 d7e4c Level-0 table #126: 1608314 bytes OK
+2025/08/12-19:47:57.051 d7e4c Delete type=0 #123

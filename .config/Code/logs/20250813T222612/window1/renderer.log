@@ -1,0 +1,900 @@
+2025-08-13 22:26:12.411 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 22:26:12.423 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 22:26:12.423 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 22:26:12.745 [info] Started local extension host with pid 75337.
+2025-08-13 22:26:12.813 [info] [Oracle.oracle-java]: Command `workbench.action.debug.run` already registered by Java (Oracle.oracle-java)
+2025-08-13 22:26:12.813 [info] [Oracle.oracle-java]: Command `workbench.action.debug.start` already registered by Java (Oracle.oracle-java)
+2025-08-13 22:26:12.813 [info] [Oracle.oracle-java]: Command `jdk.select.editor.projects` already registered by Java (Oracle.oracle-java)
+2025-08-13 22:26:13.644 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-08-13 22:26:15.892 [error] [/home/nghia/.vscode/extensions/github.copilot-chat-0.30.0]: Extension is not compatible with Code 1.102.3. Extension requires: ^1.103.0-20250728.
+2025-08-13 22:26:15.915 [error] [Extension Host] (node:75337) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-08-13 22:26:33.141 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.142 [error] Error while getting the latest version for the extension formulahendry.code-runner from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.143 [error] Error while getting the latest version for the extension github.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.143 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.144 [error] Error while getting the latest version for the extension ms-python.debugpy from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.144 [error] Error while getting the latest version for the extension ms-python.python from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.145 [error] Error while getting the latest version for the extension ms-python.vscode-pylance from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.145 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.146 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.146 [error] Error while getting the latest version for the extension ms-vscode.cpptools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.147 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.148 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.148 [error] Error while getting the latest version for the extension oracle.oracle-java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.149 [error] Error while getting the latest version for the extension pkief.material-icon-theme from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.149 [error] Error while getting the latest version for the extension redhat.java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.150 [error] Error while getting the latest version for the extension ritwickdey.liveserver from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.150 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.150 [error] Error while getting the latest version for the extension visualstudioexptteam.vscodeintellicode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.151 [error] Error while getting the latest version for the extension vscjava.vscode-gradle from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.151 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.152 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.152 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.153 [error] Error while getting the latest version for the extension vscjava.vscode-java-test from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:33.153 [error] Error while getting the latest version for the extension vscjava.vscode-maven from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:26:43.142 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. Fetch timeout: 10000ms
+2025-08-13 22:26:43.143 [error] Error while getting the latest version for the extension formulahendry.code-runner. Fetch timeout: 10000ms
+2025-08-13 22:26:43.143 [error] Error while getting the latest version for the extension github.copilot. Fetch timeout: 10000ms
+2025-08-13 22:26:43.144 [error] Error while getting the latest version for the extension github.copilot-chat. Fetch timeout: 10000ms
+2025-08-13 22:26:43.144 [error] Error while getting the latest version for the extension ms-python.debugpy. Fetch timeout: 10000ms
+2025-08-13 22:26:43.144 [error] Error while getting the latest version for the extension ms-python.python. Fetch timeout: 10000ms
+2025-08-13 22:26:43.145 [error] Error while getting the latest version for the extension ms-python.vscode-pylance. Fetch timeout: 10000ms
+2025-08-13 22:26:43.145 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs. Fetch timeout: 10000ms
+2025-08-13 22:26:43.146 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools. Fetch timeout: 10000ms
+2025-08-13 22:26:43.146 [error] Error while getting the latest version for the extension ms-vscode.cpptools. Fetch timeout: 10000ms
+2025-08-13 22:26:43.147 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack. Fetch timeout: 10000ms
+2025-08-13 22:26:43.148 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes. Fetch timeout: 10000ms
+2025-08-13 22:26:43.148 [error] Error while getting the latest version for the extension oracle.oracle-java. Fetch timeout: 10000ms
+2025-08-13 22:26:43.149 [error] Error while getting the latest version for the extension pkief.material-icon-theme. Fetch timeout: 10000ms
+2025-08-13 22:26:43.149 [error] Error while getting the latest version for the extension redhat.java. Fetch timeout: 10000ms
+2025-08-13 22:26:43.149 [error] Error while getting the latest version for the extension ritwickdey.liveserver. Fetch timeout: 10000ms
+2025-08-13 22:26:43.150 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples. Fetch timeout: 10000ms
+2025-08-13 22:26:43.150 [error] Error while getting the latest version for the extension visualstudioexptteam.vscodeintellicode. Fetch timeout: 10000ms
+2025-08-13 22:26:43.150 [error] Error while getting the latest version for the extension vscjava.vscode-gradle. Fetch timeout: 10000ms
+2025-08-13 22:26:43.151 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug. Fetch timeout: 10000ms
+2025-08-13 22:26:43.151 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency. Fetch timeout: 10000ms
+2025-08-13 22:26:43.151 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack. Fetch timeout: 10000ms
+2025-08-13 22:26:43.152 [error] Error while getting the latest version for the extension vscjava.vscode-java-test. Fetch timeout: 10000ms
+2025-08-13 22:26:43.152 [error] Error while getting the latest version for the extension vscjava.vscode-maven. Fetch timeout: 10000ms
+2025-08-13 22:27:08.896 [error] An unknown error occurred. Please consult the log for more details.
+2025-08-13 22:27:14.225 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:15.374 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:22.770 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:28.033 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:33.764 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:35.683 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:37.114 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:39.430 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:40.762 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:42.303 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:44.374 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:46.677 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:27:51.906 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:05.145 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:06.908 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:07.010 [info] [perf] Render performance baseline is 14ms
+2025-08-13 22:28:07.876 [error] Failed to fetch entitlements Failed to fetch
+2025-08-13 22:28:07.876 [error] Failed to fetch token entitlements Failed to fetch
+2025-08-13 22:28:07.876 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-08-13 22:28:07.877 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-08-13 22:28:08.088 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:09.473 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:10.640 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:12.084 [warning] Failed to fetch chat participant registry Failed to fetch
+2025-08-13 22:28:12.736 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:14.900 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:18.247 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:25.291 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:26.613 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:29.104 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:30.854 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:32.926 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:33.934 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:35.248 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:37.088 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:45.225 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:47.823 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:49.354 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:51.612 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:53.334 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:28:58.085 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:00.065 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:03.589 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.611 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.611 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.611 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.611 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.611 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.612 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.612 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.612 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.612 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.612 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.613 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.613 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.613 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.613 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.613 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.614 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.614 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.614 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.615 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.615 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.615 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.615 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.615 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.616 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.616 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.616 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.616 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.616 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.617 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.617 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.617 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.617 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:03.617 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo EAI_AGAIN api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'EAI_AGAIN',
+  errno: -3001,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:29:05.410 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:08.189 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:09.906 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:11.141 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:12.543 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:23.944 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:25.094 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:29.004 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:32.144 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:33.187 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:34.301 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:35.317 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:36.850 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:37.976 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:39.093 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:42.762 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:49.017 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 22:29:52.452 [error] Unhandled method getIdAtPosition: Error: Unhandled method getIdAtPosition
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246605
+    at re (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:246899)
+    at /home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241683
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/visualstudioexptteam.intellicode-api-usage-examples-0.2.9/dist/extension.js:2:241703)
+    at processImmediate (node:internal/timers:485:21)

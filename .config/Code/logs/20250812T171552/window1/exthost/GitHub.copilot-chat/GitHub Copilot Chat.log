@@ -1,0 +1,35 @@
+2025-08-12 17:15:56.220 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-08-12 17:15:56.220 [info] Using the Electron fetcher.
+2025-08-12 17:15:56.220 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-08-12 17:15:56.220 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-08-12 17:15:56.220 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-08-12 17:15:56.350 [info] Logged in as dacnghia-lx
+2025-08-12 17:15:57.887 [info] Got Copilot token for dacnghia-lx
+2025-08-12 17:15:57.893 [info] activationBlocker from 'languageModelAccess' took for 2108ms
+2025-08-12 17:15:57.928 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-08-12 17:15:57.928 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-08-12 17:15:57.939 [info] Registering default platform agent...
+2025-08-12 17:15:57.939 [info] activationBlocker from 'conversationFeature' took for 2156ms
+2025-08-12 17:15:57.960 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-08-12 17:15:58.873 [info] Fetched model metadata in 980ms ec05eed8-e5a5-46ed-b605-8ab8a5b07069
+2025-08-12 17:16:05.688 [info] Refetch model metadata: Succeeded in 1500ms a827baf7-7b11-4085-8c21-94a0f9e25900 (AC7A:2C52A3:1D29B0A:23C44D7:689B1464) using electron-fetch with status 200.
+2025-08-12 17:16:07.241 [info] Refetch model metadata: Succeeded in 1550ms 6ba2f725-b58a-48cb-a2d7-e61e2e2c1d76 (EA80:12B3D0:1BDF028:227B120:689B1466) using node-http with status 200.
+2025-08-12 17:16:08.618 [info] Refetch model metadata: Succeeded in 1375ms edfb32ac-5c9b-404b-b253-ef977680f022 (13BA:31474:1CAC5B1:234DB8B:689B1467) using node-fetch with status 200.
+2025-08-12 17:16:27.931 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-08-12 17:16:27.931 [info] Using the Electron fetcher.
+2025-08-12 17:16:27.931 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-08-12 17:16:27.931 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-08-12 17:16:27.931 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-08-12 17:16:28.055 [info] Logged in as dacnghia-lx
+2025-08-12 17:16:29.697 [info] Got Copilot token for dacnghia-lx
+2025-08-12 17:16:29.703 [info] activationBlocker from 'languageModelAccess' took for 2088ms
+2025-08-12 17:16:29.732 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-08-12 17:16:29.732 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-08-12 17:16:29.744 [info] Registering default platform agent...
+2025-08-12 17:16:29.746 [info] activationBlocker from 'conversationFeature' took for 2133ms
+2025-08-12 17:16:29.764 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-08-12 17:16:30.039 [info] Fetched model metadata in 336ms 89b994fe-ce13-470c-8ef8-cf08985b584c
+2025-08-12 17:46:30.487 [info] Logged in as dacnghia-lx
+2025-08-12 17:46:32.277 [info] Got Copilot token for dacnghia-lx
+2025-08-12 17:46:32.286 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-08-12 17:46:32.409 [info] BYOK: Copilot Chat known models list fetched successfully.

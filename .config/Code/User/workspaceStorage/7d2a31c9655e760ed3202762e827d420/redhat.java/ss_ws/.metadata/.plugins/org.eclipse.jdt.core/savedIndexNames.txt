@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+/home/nghia/.config/Code/User/workspaceStorage/7d2a31c9655e760ed3202762e827d420/redhat.java/ss_ws/.metadata/.plugins/org.eclipse.jdt.core

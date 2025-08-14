@@ -1,0 +1,92 @@
+2025-08-13 08:00:12.453 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 08:00:12.464 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 08:00:12.464 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 08:00:12.994 [info] Started local extension host with pid 3629.
+2025-08-13 08:00:14.027 [info] [Oracle.oracle-java]: Command `workbench.action.debug.run` already registered by Java (Oracle.oracle-java)
+2025-08-13 08:00:14.027 [info] [Oracle.oracle-java]: Command `workbench.action.debug.start` already registered by Java (Oracle.oracle-java)
+2025-08-13 08:00:14.027 [info] [Oracle.oracle-java]: Command `jdk.select.editor.projects` already registered by Java (Oracle.oracle-java)
+2025-08-13 08:00:15.584 [error] [chat entitlement] request: error Offline: Offline
+2025-08-13 08:00:15.711 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.767 [error] Error while getting the latest version for the extension formulahendry.code-runner from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.769 [error] Error while getting the latest version for the extension redhat.java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.770 [error] Error while getting the latest version for the extension github.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.771 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.771 [error] Error while getting the latest version for the extension ms-python.debugpy from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.771 [error] Error while getting the latest version for the extension ms-python.python from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.772 [error] Error while getting the latest version for the extension ms-python.vscode-pylance from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.772 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.773 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.774 [error] Error while getting the latest version for the extension ms-vscode.cpptools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.775 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.775 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.776 [error] Error while getting the latest version for the extension oracle.oracle-java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.776 [error] Error while getting the latest version for the extension pkief.material-icon-theme from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.777 [error] Error while getting the latest version for the extension visualstudioexptteam.vscodeintellicode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.777 [error] Error while getting the latest version for the extension ritwickdey.liveserver from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.778 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.778 [error] Error while getting the latest version for the extension vscjava.vscode-gradle from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.779 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.780 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.782 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.783 [error] Error while getting the latest version for the extension vscjava.vscode-java-test from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.784 [error] Error while getting the latest version for the extension vscjava.vscode-maven from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Offline
+2025-08-13 08:00:15.797 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. Offline
+2025-08-13 08:00:15.799 [error] Error while getting the latest version for the extension formulahendry.code-runner. Offline
+2025-08-13 08:00:15.799 [error] Error while getting the latest version for the extension redhat.java. Offline
+2025-08-13 08:00:15.799 [error] Error while getting the latest version for the extension github.copilot. Offline
+2025-08-13 08:00:15.800 [error] Error while getting the latest version for the extension github.copilot-chat. Offline
+2025-08-13 08:00:15.800 [error] Error while getting the latest version for the extension ms-python.debugpy. Offline
+2025-08-13 08:00:15.801 [error] Error while getting the latest version for the extension ms-python.python. Offline
+2025-08-13 08:00:15.801 [error] Error while getting the latest version for the extension ms-python.vscode-pylance. Offline
+2025-08-13 08:00:15.802 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs. Offline
+2025-08-13 08:00:15.802 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools. Offline
+2025-08-13 08:00:15.802 [error] Error while getting the latest version for the extension ms-vscode.cpptools. Offline
+2025-08-13 08:00:15.803 [error] Error while getting the latest version for the extension pkief.material-icon-theme. Offline
+2025-08-13 08:00:15.803 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes. Offline
+2025-08-13 08:00:15.803 [error] Error while getting the latest version for the extension oracle.oracle-java. Offline
+2025-08-13 08:00:15.804 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack. Offline
+2025-08-13 08:00:15.804 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples. Offline
+2025-08-13 08:00:15.804 [error] Error while getting the latest version for the extension ritwickdey.liveserver. Offline
+2025-08-13 08:00:15.805 [error] Error while getting the latest version for the extension visualstudioexptteam.vscodeintellicode. Offline
+2025-08-13 08:00:15.805 [error] Error while getting the latest version for the extension vscjava.vscode-gradle. Offline
+2025-08-13 08:00:15.805 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug. Offline
+2025-08-13 08:00:15.805 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency. Offline
+2025-08-13 08:00:15.806 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack. Offline
+2025-08-13 08:00:15.806 [error] Error while getting the latest version for the extension vscjava.vscode-java-test. Offline
+2025-08-13 08:00:15.806 [error] Error while getting the latest version for the extension vscjava.vscode-maven. Offline
+2025-08-13 08:00:16.572 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-08-13 08:00:16.706 [error] [/home/nghia/.vscode/extensions/github.copilot-chat-0.30.0]: Extension is not compatible with Code 1.102.3. Extension requires: ^1.103.0-20250728.
+2025-08-13 08:00:17.860 [warning] Failed to fetch chat participant registry Offline
+2025-08-13 08:00:18.013 [info] [perf] Render performance baseline is 90ms
+2025-08-13 08:00:19.794 [info] Extension host (LocalProcess pid: 3629) is unresponsive.
+2025-08-13 08:00:21.469 [info] UNRESPONSIVE extension host: starting to profile NOW
+2025-08-13 08:00:22.501 [error] [Extension Host] (node:3629) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-08-13 08:00:22.615 [info] Extension host (LocalProcess pid: 3629) is responsive.
+2025-08-13 08:00:22.615 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2025-08-13 08:00:22.719 [error] Failed to fetch token entitlements Offline
+2025-08-13 08:00:22.721 [error] Failed to fetch entitlements Offline
+2025-08-13 08:00:24.916 [error] [chat entitlement] request: error Offline: Offline
+2025-08-13 08:00:37.052 [error] Error while getting the latest version for the extension eamodio.gitlens. Offline
+2025-08-13 08:00:37.070 [error] Error while getting the latest version for the extension ms-azuretools.vscode-containers. Offline
+2025-08-13 08:00:37.084 [error] Offline: Offline
+    at rGe.L (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:58713)
+    at async rGe.I (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:53132)
+    at async rGe.B (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:47206)
+    at async rGe.C (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:48349)
+    at async rGe.getExtensions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:45972)
+    at async Yat.getExtensions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2334:15147)
+    at async Z9s.Rc (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2328:16755)
+    at async Z9s.$c (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2328:19399)
+    at async Z9s.Mc (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2328:13012)
+    at async vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2328:4212
+2025-08-13 08:05:17.864 [warning] Failed to fetch chat participant registry Offline
+2025-08-13 08:06:53.359 [error] Offline: Offline
+    at rGe.L (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:58713)
+    at async rGe.I (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:53132)
+    at async a (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:51855)
+    at async rGe.query (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1258:52142)
+    at async Yat.queryGallery (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2334:14745)
+    at async Promise.all (index 0)
+    at async Q9s.Mc (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2328:13556)
+    at async vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2328:4212

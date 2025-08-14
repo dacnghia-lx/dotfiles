@@ -1,0 +1,15 @@
+2025/08/14-15:29:18.360 2496a Reusing MANIFEST /home/nghia/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/08/14-15:29:18.364 2496a Recovering log #125
+2025/08/14-15:29:18.364 2496a Reusing old log /home/nghia/.config/discord/Local Storage/leveldb/000125.log 
+2025/08/14-16:23:24.998 2496a Level-0 table #129: started
+2025/08/14-16:23:25.071 2496a Level-0 table #129: 1628713 bytes OK
+2025/08/14-16:23:25.074 2496a Delete type=0 #125
+2025/08/14-16:23:25.075 2496a Compacting 4@0 + 1@1 files
+2025/08/14-16:23:25.114 2496a Generated table #130@0: 129 keys, 3177996 bytes
+2025/08/14-16:23:25.114 2496a Compacted 4@0 + 1@1 files => 3177996 bytes
+2025/08/14-16:23:25.117 2496a compacted to: files[ 0 2 0 0 0 0 0 ]
+2025/08/14-16:23:25.117 2496a Delete type=2 #119
+2025/08/14-16:23:25.117 2496a Delete type=2 #124
+2025/08/14-16:23:25.117 2496a Delete type=2 #121
+2025/08/14-16:23:25.117 2496a Delete type=2 #129
+2025/08/14-16:23:25.117 2496a Delete type=2 #126

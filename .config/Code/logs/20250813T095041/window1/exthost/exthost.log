@@ -1,0 +1,40 @@
+2025-08-13 09:50:43.227 [info] Extension host with pid 225037 started
+2025-08-13 09:50:43.227 [info] Skipping acquiring lock for /home/nghia/.config/Code/User/workspaceStorage/7d2a31c9655e760ed3202762e827d420.
+2025-08-13 09:50:43.378 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-08-13 09:50:43.397 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-08-13 09:50:43.410 [info] ExtensionService#_doActivateExtension Oracle.oracle-java, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:43.505 [info] ExtensionService#_doActivateExtension redhat.java, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:43.706 [info] ExtensionService#_doActivateExtension VisualStudioExptTeam.vscodeintellicode, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:43.733 [info] ExtensionService#_doActivateExtension vscjava.vscode-java-debug, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:43.761 [info] ExtensionService#_doActivateExtension vscjava.vscode-java-dependency, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:43.812 [info] ExtensionService#_doActivateExtension vscjava.vscode-java-pack, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:44.405 [warning] [redhat.java] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for '[java]', provide the URI of a resource or 'null' for any resource.
+2025-08-13 09:50:44.569 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-08-13 09:50:44.683 [info] ExtensionService#_doActivateExtension vscjava.vscode-java-test, startup: false, activationEvent: 'onLanguage:java'
+2025-08-13 09:50:44.920 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-08-13 09:50:45.059 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-08-13 09:50:45.181 [warning] [redhat.java] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for '[java]', provide the URI of a resource or 'null' for any resource.
+2025-08-13 09:50:45.441 [info] Eager extensions activated
+2025-08-13 09:50:45.561 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:45.565 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:45.595 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:45.675 [info] ExtensionService#_doActivateExtension formulahendry.code-runner, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:45.751 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:53.155 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:54.614 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:50:54.636 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-08-13 09:51:00.560 [error] [redhat.java] provider FAILED
+2025-08-13 09:51:00.579 [error] Error: The request (id: 1, method: 'textDocument/documentSymbol') has been cancelled
+    at /home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1072224
+    at re (/home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1072518)
+    at /home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1067302
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1067322)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 09:51:00.580 [error] [redhat.java] provider FAILED
+2025-08-13 09:51:00.580 [error] Error: The request (id: 2, method: 'textDocument/documentSymbol') has been cancelled
+    at /home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1072224
+    at re (/home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1072518)
+    at /home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1067302
+    at Immediate.<anonymous> (/home/nghia/.vscode/extensions/redhat.java-1.44.0-linux-x64/dist/extension.js:2:1067322)
+    at processImmediate (node:internal/timers:485:21)
+2025-08-13 10:04:43.405 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'

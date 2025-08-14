@@ -1,0 +1,250 @@
+[2025-Jul-31 02:02:23.939 +07:00][11136:11136][info ] Logging initialized
+[2025-Jul-31 02:02:23.939 +07:00][11136:11136][info ] Initializing krisp SDK...
+[2025-Jul-31 02:02:23.939 +07:00][11136:11136][info ] DoKrispInitialize
+[2025-Jul-31 02:02:24.289 +07:00][11136:11136][info ] LoadDynamicKrisp
+[2025-Jul-31 02:02:24.289 +07:00][11136:11136][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jul-31 02:02:24.289 +07:00][11136:11136][info ] Initializing Krisp SDK in PID 11136, addr 0x7fc3a30d9a00
+[2025-Jul-31 02:02:24.289 +07:00][11136:11136][info ] Initialized Krisp SDK successfully
+[2025-Jul-31 02:02:24.289 +07:00][11136:11136][info ] Krisp SDK initialized
+[2025-Jul-31 02:08:21.817 +07:00][13143:13143][info ] Logging initialized
+[2025-Jul-31 02:08:21.817 +07:00][13143:13143][info ] Initializing krisp SDK...
+[2025-Jul-31 02:08:21.817 +07:00][13143:13143][info ] DoKrispInitialize
+[2025-Jul-31 02:08:22.131 +07:00][13143:13143][info ] LoadDynamicKrisp
+[2025-Jul-31 02:08:22.131 +07:00][13143:13143][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jul-31 02:08:22.131 +07:00][13143:13143][info ] Initializing Krisp SDK in PID 13143, addr 0x7fe131e59a00
+[2025-Jul-31 02:08:22.131 +07:00][13143:13143][info ] Initialized Krisp SDK successfully
+[2025-Jul-31 02:08:22.131 +07:00][13143:13143][info ] Krisp SDK initialized
+[2025-Jul-31 02:09:29.969 +07:00][13541:13541][info ] Logging initialized
+[2025-Jul-31 02:09:29.969 +07:00][13541:13541][info ] Initializing krisp SDK...
+[2025-Jul-31 02:09:29.969 +07:00][13541:13541][info ] DoKrispInitialize
+[2025-Jul-31 02:09:30.293 +07:00][13541:13541][info ] LoadDynamicKrisp
+[2025-Jul-31 02:09:30.293 +07:00][13541:13541][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jul-31 02:09:30.293 +07:00][13541:13541][info ] Initializing Krisp SDK in PID 13541, addr 0x7f86c8569a00
+[2025-Jul-31 02:09:30.293 +07:00][13541:13541][info ] Initialized Krisp SDK successfully
+[2025-Jul-31 02:09:30.293 +07:00][13541:13541][info ] Krisp SDK initialized
+[2025-Jul-31 14:35:07.832 +07:00][66279:66279][info ] Logging initialized
+[2025-Jul-31 14:35:07.832 +07:00][66279:66279][info ] Initializing krisp SDK...
+[2025-Jul-31 14:35:07.832 +07:00][66279:66279][info ] DoKrispInitialize
+[2025-Jul-31 14:35:08.186 +07:00][66279:66279][info ] LoadDynamicKrisp
+[2025-Jul-31 14:35:08.186 +07:00][66279:66279][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jul-31 14:35:08.186 +07:00][66279:66279][info ] Initializing Krisp SDK in PID 66279, addr 0x7fa834a19a00
+[2025-Jul-31 14:35:08.188 +07:00][66279:66279][info ] Initialized Krisp SDK successfully
+[2025-Jul-31 14:35:08.188 +07:00][66279:66279][info ] Krisp SDK initialized
+[2025-Jul-31 14:35:25.021 +07:00][66279:66317][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 14:35:25.021 +07:00][66279:66317][info ] Setting Krisp model: full_NC
+[2025-Jul-31 14:35:25.063 +07:00][66279:66317][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 14:53:00.676 +07:00][ 1559: 1559][info ] Logging initialized
+[2025-Jul-31 14:53:00.676 +07:00][ 1559: 1559][info ] Initializing krisp SDK...
+[2025-Jul-31 14:53:00.676 +07:00][ 1559: 1559][info ] DoKrispInitialize
+[2025-Jul-31 14:53:01.007 +07:00][ 1559: 1559][info ] LoadDynamicKrisp
+[2025-Jul-31 14:53:01.007 +07:00][ 1559: 1559][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jul-31 14:53:01.007 +07:00][ 1559: 1559][info ] Initializing Krisp SDK in PID 1559, addr 0x7fc86e959a00
+[2025-Jul-31 14:53:01.008 +07:00][ 1559: 1559][info ] Initialized Krisp SDK successfully
+[2025-Jul-31 14:53:01.008 +07:00][ 1559: 1559][info ] Krisp SDK initialized
+[2025-Jul-31 14:53:10.359 +07:00][ 1559: 1601][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 14:53:10.359 +07:00][ 1559: 1601][info ] Setting Krisp model: full_NC
+[2025-Jul-31 14:53:10.399 +07:00][ 1559: 1601][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 14:53:38.901 +07:00][ 1559: 1591][info ] KrispVADReset
+[2025-Jul-31 16:55:28.624 +07:00][ 2169: 2169][info ] Logging initialized
+[2025-Jul-31 16:55:28.624 +07:00][ 2169: 2169][info ] Initializing krisp SDK...
+[2025-Jul-31 16:55:28.624 +07:00][ 2169: 2169][info ] DoKrispInitialize
+[2025-Jul-31 16:55:28.961 +07:00][ 2169: 2169][info ] LoadDynamicKrisp
+[2025-Jul-31 16:55:28.961 +07:00][ 2169: 2169][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jul-31 16:55:28.961 +07:00][ 2169: 2169][info ] Initializing Krisp SDK in PID 2169, addr 0x7f4bb7d59a00
+[2025-Jul-31 16:55:28.962 +07:00][ 2169: 2169][info ] Initialized Krisp SDK successfully
+[2025-Jul-31 16:55:28.962 +07:00][ 2169: 2169][info ] Krisp SDK initialized
+[2025-Jul-31 17:09:56.760 +07:00][ 2169: 2215][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 17:09:56.760 +07:00][ 2169: 2215][info ] Setting Krisp model: full_NC
+[2025-Jul-31 17:09:56.800 +07:00][ 2169: 2215][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 17:25:38.898 +07:00][ 2169: 2200][info ] KrispVADReset
+[2025-Jul-31 17:26:00.750 +07:00][ 2169: 2215][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Jul-31 17:29:43.902 +07:00][ 2169: 2200][info ] KrispVADReset
+[2025-Aug-01 11:05:49.748 +07:00][11683:11683][info ] Logging initialized
+[2025-Aug-01 11:05:49.748 +07:00][11683:11683][info ] Initializing krisp SDK...
+[2025-Aug-01 11:05:49.748 +07:00][11683:11683][info ] DoKrispInitialize
+[2025-Aug-01 11:05:50.080 +07:00][11683:11683][info ] LoadDynamicKrisp
+[2025-Aug-01 11:05:50.080 +07:00][11683:11683][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-01 11:05:50.080 +07:00][11683:11683][info ] Initializing Krisp SDK in PID 11683, addr 0x7ff7e1559a00
+[2025-Aug-01 11:05:50.081 +07:00][11683:11683][info ] Initialized Krisp SDK successfully
+[2025-Aug-01 11:05:50.081 +07:00][11683:11683][info ] Krisp SDK initialized
+[2025-Aug-02 09:21:45.503 +07:00][ 4885: 4885][info ] Logging initialized
+[2025-Aug-02 09:21:45.503 +07:00][ 4885: 4885][info ] Initializing krisp SDK...
+[2025-Aug-02 09:21:45.503 +07:00][ 4885: 4885][info ] DoKrispInitialize
+[2025-Aug-02 09:21:45.840 +07:00][ 4885: 4885][info ] LoadDynamicKrisp
+[2025-Aug-02 09:21:45.840 +07:00][ 4885: 4885][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-02 09:21:45.840 +07:00][ 4885: 4885][info ] Initializing Krisp SDK in PID 4885, addr 0x7fba4a759a00
+[2025-Aug-02 09:21:45.841 +07:00][ 4885: 4885][info ] Initialized Krisp SDK successfully
+[2025-Aug-02 09:21:45.841 +07:00][ 4885: 4885][info ] Krisp SDK initialized
+[2025-Aug-02 15:04:49.142 +07:00][42722:42722][info ] Logging initialized
+[2025-Aug-02 15:04:49.142 +07:00][42722:42722][info ] Initializing krisp SDK...
+[2025-Aug-02 15:04:49.142 +07:00][42722:42722][info ] DoKrispInitialize
+[2025-Aug-02 15:04:49.608 +07:00][42722:42722][info ] LoadDynamicKrisp
+[2025-Aug-02 15:04:49.608 +07:00][42722:42722][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-02 15:04:49.608 +07:00][42722:42722][info ] Initializing Krisp SDK in PID 42722, addr 0x7fc89af19a00
+[2025-Aug-02 15:04:49.610 +07:00][42722:42722][info ] Initialized Krisp SDK successfully
+[2025-Aug-02 15:04:49.610 +07:00][42722:42722][info ] Krisp SDK initialized
+[2025-Aug-02 15:05:40.849 +07:00][43266:43266][info ] Logging initialized
+[2025-Aug-02 15:05:40.849 +07:00][43266:43266][info ] Initializing krisp SDK...
+[2025-Aug-02 15:05:40.849 +07:00][43266:43266][info ] DoKrispInitialize
+[2025-Aug-02 15:05:42.055 +07:00][43266:43266][info ] LoadDynamicKrisp
+[2025-Aug-02 15:05:42.055 +07:00][43266:43266][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-02 15:05:42.055 +07:00][43266:43266][info ] Initializing Krisp SDK in PID 43266, addr 0x7f45d38e9a00
+[2025-Aug-02 15:05:42.055 +07:00][43266:43266][info ] Initialized Krisp SDK successfully
+[2025-Aug-02 15:05:42.055 +07:00][43266:43266][info ] Krisp SDK initialized
+[2025-Aug-03 21:19:40.104 +07:00][ 2007: 2007][info ] Logging initialized
+[2025-Aug-03 21:19:40.104 +07:00][ 2007: 2007][info ] Initializing krisp SDK...
+[2025-Aug-03 21:19:40.104 +07:00][ 2007: 2007][info ] DoKrispInitialize
+[2025-Aug-03 21:19:40.387 +07:00][ 2007: 2007][info ] LoadDynamicKrisp
+[2025-Aug-03 21:19:40.387 +07:00][ 2007: 2007][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-03 21:19:40.387 +07:00][ 2007: 2007][info ] Initializing Krisp SDK in PID 2007, addr 0x7f43d3f59a00
+[2025-Aug-03 21:19:40.387 +07:00][ 2007: 2007][info ] Initialized Krisp SDK successfully
+[2025-Aug-03 21:19:40.387 +07:00][ 2007: 2007][info ] Krisp SDK initialized
+[2025-Aug-04 14:02:23.010 +07:00][ 1212: 1212][info ] Logging initialized
+[2025-Aug-04 14:02:23.010 +07:00][ 1212: 1212][info ] Initializing krisp SDK...
+[2025-Aug-04 14:02:23.010 +07:00][ 1212: 1212][info ] DoKrispInitialize
+[2025-Aug-04 14:02:23.288 +07:00][ 1212: 1212][info ] LoadDynamicKrisp
+[2025-Aug-04 14:02:23.288 +07:00][ 1212: 1212][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-04 14:02:23.288 +07:00][ 1212: 1212][info ] Initializing Krisp SDK in PID 1212, addr 0x7fe62e659a00
+[2025-Aug-04 14:02:23.289 +07:00][ 1212: 1212][info ] Initialized Krisp SDK successfully
+[2025-Aug-04 14:02:23.289 +07:00][ 1212: 1212][info ] Krisp SDK initialized
+[2025-Aug-04 14:02:31.733 +07:00][ 1212: 1259][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 14:02:31.733 +07:00][ 1212: 1259][info ] Setting Krisp model: full_NC
+[2025-Aug-04 14:02:31.767 +07:00][ 1212: 1259][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 15:26:43.074 +07:00][ 1751: 1751][info ] Logging initialized
+[2025-Aug-04 15:26:43.074 +07:00][ 1751: 1751][info ] Initializing krisp SDK...
+[2025-Aug-04 15:26:43.074 +07:00][ 1751: 1751][info ] DoKrispInitialize
+[2025-Aug-04 15:26:43.382 +07:00][ 1751: 1751][info ] LoadDynamicKrisp
+[2025-Aug-04 15:26:43.382 +07:00][ 1751: 1751][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-04 15:26:43.382 +07:00][ 1751: 1751][info ] Initializing Krisp SDK in PID 1751, addr 0x7fdaf1969a00
+[2025-Aug-04 15:26:43.382 +07:00][ 1751: 1751][info ] Initialized Krisp SDK successfully
+[2025-Aug-04 15:26:43.382 +07:00][ 1751: 1751][info ] Krisp SDK initialized
+[2025-Aug-04 15:26:51.427 +07:00][ 1751: 1907][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 15:26:51.427 +07:00][ 1751: 1907][info ] Setting Krisp model: full_NC
+[2025-Aug-04 15:26:51.467 +07:00][ 1751: 1907][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 15:33:12.098 +07:00][ 1213: 1213][info ] Logging initialized
+[2025-Aug-04 15:33:12.098 +07:00][ 1213: 1213][info ] Initializing krisp SDK...
+[2025-Aug-04 15:33:12.098 +07:00][ 1213: 1213][info ] DoKrispInitialize
+[2025-Aug-04 15:33:12.377 +07:00][ 1213: 1213][info ] LoadDynamicKrisp
+[2025-Aug-04 15:33:12.377 +07:00][ 1213: 1213][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-04 15:33:12.377 +07:00][ 1213: 1213][info ] Initializing Krisp SDK in PID 1213, addr 0x7fde39a59a00
+[2025-Aug-04 15:33:12.377 +07:00][ 1213: 1213][info ] Initialized Krisp SDK successfully
+[2025-Aug-04 15:33:12.377 +07:00][ 1213: 1213][info ] Krisp SDK initialized
+[2025-Aug-04 15:33:45.851 +07:00][ 1213: 1266][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 15:33:45.851 +07:00][ 1213: 1266][info ] Setting Krisp model: full_NC
+[2025-Aug-04 15:33:45.886 +07:00][ 1213: 1266][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 15:47:25.931 +07:00][ 1980: 1980][info ] Logging initialized
+[2025-Aug-04 15:47:25.931 +07:00][ 1980: 1980][info ] Initializing krisp SDK...
+[2025-Aug-04 15:47:25.931 +07:00][ 1980: 1980][info ] DoKrispInitialize
+[2025-Aug-04 15:47:26.233 +07:00][ 1980: 1980][info ] LoadDynamicKrisp
+[2025-Aug-04 15:47:26.233 +07:00][ 1980: 1980][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-04 15:47:26.233 +07:00][ 1980: 1980][info ] Initializing Krisp SDK in PID 1980, addr 0x7f1066359a00
+[2025-Aug-04 15:47:26.234 +07:00][ 1980: 1980][info ] Initialized Krisp SDK successfully
+[2025-Aug-04 15:47:26.234 +07:00][ 1980: 1980][info ] Krisp SDK initialized
+[2025-Aug-04 15:47:35.558 +07:00][ 1980: 2030][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 15:47:35.558 +07:00][ 1980: 2030][info ] Setting Krisp model: full_NC
+[2025-Aug-04 15:47:35.591 +07:00][ 1980: 2030][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 17:52:23.932 +07:00][ 1980: 2015][info ] KrispVADReset
+[2025-Aug-04 17:52:23.939 +07:00][ 1980: 2030][info ] KrispNCReset
+[2025-Aug-04 17:52:23.939 +07:00][ 1980: 2030][info ] KrispNCSetup: sampleRate = 8000, duration = 10
+[2025-Aug-04 17:52:23.939 +07:00][ 1980: 2030][info ] Setting Krisp model: small_NC_8k
+[2025-Aug-04 17:53:29.564 +07:00][ 1980: 2030][info ] KrispNCReset
+[2025-Aug-04 17:53:29.564 +07:00][ 1980: 2030][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 17:53:29.564 +07:00][ 1980: 2030][info ] Setting Krisp model: full_NC
+[2025-Aug-04 17:53:29.589 +07:00][ 1980: 2030][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 18:12:58.975 +07:00][ 1980: 2015][info ] KrispVADReset
+[2025-Aug-04 21:42:06.911 +07:00][ 3960: 3960][info ] Logging initialized
+[2025-Aug-04 21:42:06.911 +07:00][ 3960: 3960][info ] Initializing krisp SDK...
+[2025-Aug-04 21:42:06.911 +07:00][ 3960: 3960][info ] DoKrispInitialize
+[2025-Aug-04 21:42:07.196 +07:00][ 3960: 3960][info ] LoadDynamicKrisp
+[2025-Aug-04 21:42:07.196 +07:00][ 3960: 3960][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-04 21:42:07.196 +07:00][ 3960: 3960][info ] Initializing Krisp SDK in PID 3960, addr 0x7f616a859a00
+[2025-Aug-04 21:42:07.196 +07:00][ 3960: 3960][info ] Initialized Krisp SDK successfully
+[2025-Aug-04 21:42:07.196 +07:00][ 3960: 3960][info ] Krisp SDK initialized
+[2025-Aug-04 21:42:14.528 +07:00][ 3960: 4006][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 21:42:14.528 +07:00][ 3960: 4006][info ] Setting Krisp model: full_NC
+[2025-Aug-04 21:42:14.562 +07:00][ 3960: 4006][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 22:14:08.167 +07:00][ 3960: 3991][info ] KrispVADReset
+[2025-Aug-04 22:14:12.156 +07:00][ 3960: 4006][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-04 22:20:06.600 +07:00][ 3960: 3991][info ] KrispVADReset
+[2025-Aug-06 13:39:22.907 +07:00][ 1940: 1940][info ] Logging initialized
+[2025-Aug-06 13:39:22.907 +07:00][ 1940: 1940][info ] Initializing krisp SDK...
+[2025-Aug-06 13:39:22.907 +07:00][ 1940: 1940][info ] DoKrispInitialize
+[2025-Aug-06 13:39:23.204 +07:00][ 1940: 1940][info ] LoadDynamicKrisp
+[2025-Aug-06 13:39:23.204 +07:00][ 1940: 1940][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-06 13:39:23.204 +07:00][ 1940: 1940][info ] Initializing Krisp SDK in PID 1940, addr 0x7fea26919ab0
+[2025-Aug-06 13:39:23.205 +07:00][ 1940: 1940][info ] Initialized Krisp SDK successfully
+[2025-Aug-06 13:39:23.205 +07:00][ 1940: 1940][info ] Krisp SDK initialized
+[2025-Aug-06 13:39:28.644 +07:00][ 1940: 2008][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-06 13:39:28.645 +07:00][ 1940: 2008][info ] Setting Krisp model: full_NC
+[2025-Aug-06 13:39:28.676 +07:00][ 1940: 2008][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-06 17:42:47.768 +07:00][ 1940: 1988][info ] KrispVADReset
+[2025-Aug-07 21:16:53.576 +07:00][ 8572: 8572][info ] Logging initialized
+[2025-Aug-07 21:16:53.576 +07:00][ 8572: 8572][info ] Initializing krisp SDK...
+[2025-Aug-07 21:16:53.576 +07:00][ 8572: 8572][info ] DoKrispInitialize
+[2025-Aug-07 21:16:53.857 +07:00][ 8572: 8572][info ] LoadDynamicKrisp
+[2025-Aug-07 21:16:53.857 +07:00][ 8572: 8572][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-07 21:16:53.857 +07:00][ 8572: 8572][info ] Initializing Krisp SDK in PID 8572, addr 0x7f0e02d41ab0
+[2025-Aug-07 21:16:53.857 +07:00][ 8572: 8572][info ] Initialized Krisp SDK successfully
+[2025-Aug-07 21:16:53.857 +07:00][ 8572: 8572][info ] Krisp SDK initialized
+[2025-Aug-07 21:17:01.853 +07:00][ 8572: 8624][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-07 21:17:01.853 +07:00][ 8572: 8624][info ] Setting Krisp model: full_NC
+[2025-Aug-07 21:17:01.880 +07:00][ 8572: 8624][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-07 21:41:59.826 +07:00][ 8572: 8624][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-07 21:42:02.035 +07:00][ 8572: 8603][info ] KrispVADReset
+[2025-Aug-07 21:45:32.460 +07:00][ 8572: 8603][info ] KrispVADReset
+[2025-Aug-08 17:00:24.273 +07:00][21244:21244][info ] Logging initialized
+[2025-Aug-08 17:00:24.273 +07:00][21244:21244][info ] Initializing krisp SDK...
+[2025-Aug-08 17:00:24.273 +07:00][21244:21244][info ] DoKrispInitialize
+[2025-Aug-08 17:00:24.586 +07:00][21244:21244][info ] LoadDynamicKrisp
+[2025-Aug-08 17:00:24.586 +07:00][21244:21244][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-08 17:00:24.586 +07:00][21244:21244][info ] Initializing Krisp SDK in PID 21244, addr 0x7f2bcb619ab0
+[2025-Aug-08 17:00:24.587 +07:00][21244:21244][info ] Initialized Krisp SDK successfully
+[2025-Aug-08 17:00:24.587 +07:00][21244:21244][info ] Krisp SDK initialized
+[2025-Aug-08 17:32:38.011 +07:00][21244:21453][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-08 17:32:38.011 +07:00][21244:21453][info ] Setting Krisp model: full_NC
+[2025-Aug-08 17:32:38.060 +07:00][21244:21453][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-08 18:03:35.315 +07:00][21244:21430][info ] KrispVADReset
+[2025-Aug-09 01:11:12.311 +07:00][ 1842: 1842][info ] Logging initialized
+[2025-Aug-09 01:11:12.311 +07:00][ 1842: 1842][info ] Initializing krisp SDK...
+[2025-Aug-09 01:11:12.311 +07:00][ 1842: 1842][info ] DoKrispInitialize
+[2025-Aug-09 01:11:13.123 +07:00][ 1842: 1842][info ] LoadDynamicKrisp
+[2025-Aug-09 01:11:13.123 +07:00][ 1842: 1842][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-09 01:11:13.123 +07:00][ 1842: 1842][info ] Initializing Krisp SDK in PID 1842, addr 0x7f0b1b919ab0
+[2025-Aug-09 01:11:13.124 +07:00][ 1842: 1842][info ] Initialized Krisp SDK successfully
+[2025-Aug-09 01:11:13.124 +07:00][ 1842: 1842][info ] Krisp SDK initialized
+[2025-Aug-09 02:51:59.293 +07:00][10059:10059][info ] Logging initialized
+[2025-Aug-09 02:51:59.293 +07:00][10059:10059][info ] Initializing krisp SDK...
+[2025-Aug-09 02:51:59.293 +07:00][10059:10059][info ] DoKrispInitialize
+[2025-Aug-09 02:51:59.588 +07:00][10059:10059][info ] LoadDynamicKrisp
+[2025-Aug-09 02:51:59.588 +07:00][10059:10059][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-09 02:51:59.588 +07:00][10059:10059][info ] Initializing Krisp SDK in PID 10059, addr 0x7f9c14609ab0
+[2025-Aug-09 02:51:59.589 +07:00][10059:10059][info ] Initialized Krisp SDK successfully
+[2025-Aug-09 02:51:59.589 +07:00][10059:10059][info ] Krisp SDK initialized
+[2025-Aug-09 02:52:12.162 +07:00][10059:10140][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Aug-09 02:52:12.162 +07:00][10059:10140][info ] Setting Krisp model: full_NC
+[2025-Aug-09 02:52:12.195 +07:00][10059:10140][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Aug-09 02:52:32.042 +07:00][10059:10120][info ] KrispVADReset
+[2025-Aug-09 10:06:48.424 +07:00][36105:36105][info ] Logging initialized
+[2025-Aug-09 10:06:48.424 +07:00][36105:36105][info ] Initializing krisp SDK...
+[2025-Aug-09 10:06:48.424 +07:00][36105:36105][info ] DoKrispInitialize
+[2025-Aug-09 10:06:48.707 +07:00][36105:36105][info ] LoadDynamicKrisp
+[2025-Aug-09 10:06:48.707 +07:00][36105:36105][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-09 10:06:48.707 +07:00][36105:36105][info ] Initializing Krisp SDK in PID 36105, addr 0x7f3719459ab0
+[2025-Aug-09 10:06:48.707 +07:00][36105:36105][info ] Initialized Krisp SDK successfully
+[2025-Aug-09 10:06:48.707 +07:00][36105:36105][info ] Krisp SDK initialized
+[2025-Aug-12 19:43:44.446 +07:00][884454:884454][info ] Logging initialized
+[2025-Aug-12 19:43:44.446 +07:00][884454:884454][info ] Initializing krisp SDK...
+[2025-Aug-12 19:43:44.446 +07:00][884454:884454][info ] DoKrispInitialize
+[2025-Aug-12 19:43:44.731 +07:00][884454:884454][info ] LoadDynamicKrisp
+[2025-Aug-12 19:43:44.731 +07:00][884454:884454][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-12 19:43:44.731 +07:00][884454:884454][info ] Initializing Krisp SDK in PID 884454, addr 0x7f4dc2219ab0
+[2025-Aug-12 19:43:44.731 +07:00][884454:884454][info ] Initialized Krisp SDK successfully
+[2025-Aug-12 19:43:44.731 +07:00][884454:884454][info ] Krisp SDK initialized
+[2025-Aug-14 15:29:20.739 +07:00][150008:150008][info ] Logging initialized
+[2025-Aug-14 15:29:20.739 +07:00][150008:150008][info ] Initializing krisp SDK...
+[2025-Aug-14 15:29:20.739 +07:00][150008:150008][info ] DoKrispInitialize
+[2025-Aug-14 15:29:21.029 +07:00][150008:150008][info ] LoadDynamicKrisp
+[2025-Aug-14 15:29:21.029 +07:00][150008:150008][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-14 15:29:21.029 +07:00][150008:150008][info ] Initializing Krisp SDK in PID 150008, addr 0x7fdaf3e49ab0
+[2025-Aug-14 15:29:21.030 +07:00][150008:150008][info ] Initialized Krisp SDK successfully
+[2025-Aug-14 15:29:21.030 +07:00][150008:150008][info ] Krisp SDK initialized

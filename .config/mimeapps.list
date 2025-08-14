@@ -1,0 +1,14 @@
+[Added Associations]
+application/x-krita=krita.desktop;
+text/plain=gedit-4.desktop;gedit-2.desktop;gedit.desktop;
+text/x-csrc=gedit-3.desktop;vim-2.desktop;
+
+[Default Applications]
+application/x-krita=krita.desktop;
+text/html=thorium-browser.desktop
+text/plain=gedit-4.desktop;
+text/x-csrc=gedit-3.desktop;
+x-scheme-handler/about=thorium-browser.desktop
+x-scheme-handler/http=thorium-browser.desktop
+x-scheme-handler/https=thorium-browser.desktop
+x-scheme-handler/unknown=thorium-browser.desktop

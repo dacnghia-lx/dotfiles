@@ -1,0 +1,96 @@
+2025-08-12 18:00:00.557 [info] [certificates] Removed 1 expired certificates
+2025-08-12 18:00:01.588 [info] [fetcher] Using Helix fetcher.
+2025-08-12 18:00:01.588 [info] [code-referencing] Public code references are enabled.
+2025-08-12 18:00:02.387 [info] [fetcher] Using Helix fetcher.
+2025-08-12 18:00:41.826 [info] [certificates] Removed 1 expired certificates
+2025-08-12 18:00:42.796 [info] [fetcher] Using Helix fetcher.
+2025-08-12 18:00:42.796 [info] [code-referencing] Public code references are enabled.
+2025-08-12 18:00:44.619 [info] [fetcher] Using Helix fetcher.
+2025-08-12 18:00:45.622 [warning] [relatedFiles] unknown language java
+2025-08-12 18:00:46.087 [info] [fetchCompletions] Request 12c824da-a8d2-49da-b416-ab7e14d57bdf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 405.74056800000017ms
+2025-08-12 18:00:46.140 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:01:03.068 [info] [fetchCompletions] Request e5683961-5c34-412a-9f2a-c95bb540858c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 182.52880000000005ms
+2025-08-12 18:01:03.110 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:01:03.306 [info] [fetchCompletions] Request cd49377e-3d13-4eef-865a-db7085e3f302 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 184.86861900000076ms
+2025-08-12 18:01:03.418 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2025-08-12 18:01:04.339 [info] [fetchCompletions] Request 43ab52a6-7215-4dac-a433-0cc23a718fa2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 190.1674579999999ms
+2025-08-12 18:01:04.348 [error] [AsyncCompletionManager] [43ab52a6-7215-4dac-a433-0cc23a718fa2] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:447:10)
+    at abortSignal (node:internal/abort_controller:433:3)
+    at AbortController.abort (node:internal/abort_controller:466:5)
+    at /home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/networking.ts:237:19
+    at xse.invoke (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at UU.cancel (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at kse.cancel (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Wc.cancelRequest (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Wc.getFirstMatchingRequest (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/ghostText.ts:956:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2025-08-12 18:01:04.527 [info] [fetchCompletions] Request 23c65eef-7671-49fe-9094-6bc961c5b3a9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 178.1309739999997ms
+2025-08-12 18:01:04.545 [error] [AsyncCompletionManager] [23c65eef-7671-49fe-9094-6bc961c5b3a9] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:447:10)
+    at abortSignal (node:internal/abort_controller:433:3)
+    at AbortController.abort (node:internal/abort_controller:466:5)
+    at /home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/networking.ts:237:19
+    at xse.invoke (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at UU.cancel (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at kse.cancel (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Wc.cancelRequest (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Wc.getFirstMatchingRequest (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/ghostText.ts:956:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2025-08-12 18:01:05.241 [info] [fetchCompletions] Request c79a7ff6-c1c5-47ed-987e-08ed62026fb4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 203.8646140000019ms
+2025-08-12 18:01:05.297 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:01:05.524 [info] [fetchCompletions] Request 83428921-d297-42e1-bbbb-ffebddd41665 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 219.312539999999ms
+2025-08-12 18:01:05.672 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2025-08-12 18:01:17.509 [info] [fetchCompletions] Request f89db0ba-626b-470c-8970-25e9f6c126a7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 178.31592100000125ms
+2025-08-12 18:01:17.545 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:01:17.753 [info] [fetchCompletions] Request 4555fa2a-4a87-4e0b-9228-5209a8c7f0df at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 182.0325789999988ms
+2025-08-12 18:01:17.796 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:01:18.165 [info] [fetchCompletions] Request 8835574a-39d1-4a7b-b2e3-d7909d8008f6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 227.48862599999848ms
+2025-08-12 18:01:18.204 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:01:18.517 [info] [fetchCompletions] Request f3863661-82fb-439d-842c-716afdae2d2f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 173.98429199999373ms
+2025-08-12 18:01:18.630 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2025-08-12 18:03:43.338 [info] [fetchCompletions] Request f253e3e4-c694-48f7-9e2b-c6c43a8dcce0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 552.793107000005ms
+2025-08-12 18:03:43.376 [error] [AsyncCompletionManager] [f253e3e4-c694-48f7-9e2b-c6c43a8dcce0] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:447:10)
+    at abortSignal (node:internal/abort_controller:433:3)
+    at AbortController.abort (node:internal/abort_controller:466:5)
+    at /home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/networking.ts:237:19
+    at xse.invoke (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at UU.cancel (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at kse.cancel (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Wc.cancelRequest (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Wc.getFirstMatchingRequest (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/ghostText/ghostText.ts:956:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2025-08-12 18:03:43.651 [info] [fetchCompletions] Request 7f300a78-e61e-409d-a780-7c0f8ae87160 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 274.4420640000026ms
+2025-08-12 18:03:43.653 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:03:44.650 [info] [fetchCompletions] Request e6209e3f-c213-4eb3-aa0a-2d0276ae66d6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 177.53400500002317ms
+2025-08-12 18:03:45.216 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:03:45.519 [info] [fetchCompletions] Request aa30798c-a3f2-411f-b4e3-bd48afbd6d3c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 191.60856400002376ms
+2025-08-12 18:03:45.623 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:03:47.329 [info] [fetchCompletions] Request 0612fbed-c81b-43a5-a5c0-d27c1d9e0128 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 189.10162499998114ms
+2025-08-12 18:03:47.402 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-08-12 18:03:47.577 [info] [fetchCompletions] Request 2b6a75f0-fc81-4528-a77d-5ee6da9a03ac at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 165.18486300000222ms
+2025-08-12 18:03:47.681 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2025-08-12 18:03:57.718 [info] [fetchCompletions] Request 032a0841-e096-40f3-ab09-65d58626f912 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 249.9559279999812ms
+2025-08-12 18:03:57.719 [info] [streamChoices] solution 0 returned. finish reason: [stop]

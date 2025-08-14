@@ -1,0 +1,140 @@
+2025-08-13 22:10:57.284 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 22:10:57.295 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 22:10:57.296 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-13 22:10:57.652 [info] Started local extension host with pid 8870.
+2025-08-13 22:10:57.748 [info] [Oracle.oracle-java]: Command `workbench.action.debug.run` already registered by Java (Oracle.oracle-java)
+2025-08-13 22:10:57.748 [info] [Oracle.oracle-java]: Command `workbench.action.debug.start` already registered by Java (Oracle.oracle-java)
+2025-08-13 22:10:57.748 [info] [Oracle.oracle-java]: Command `jdk.select.editor.projects` already registered by Java (Oracle.oracle-java)
+2025-08-13 22:10:58.519 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-08-13 22:10:59.951 [error] [Extension Host] (node:8870) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-08-13 22:11:00.826 [error] [/home/nghia/.vscode/extensions/github.copilot-chat-0.30.0]: Extension is not compatible with Code 1.102.3. Extension requires: ^1.103.0-20250728.
+2025-08-13 22:11:18.030 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.031 [error] Error while getting the latest version for the extension formulahendry.code-runner from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.031 [error] Error while getting the latest version for the extension github.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.031 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.032 [error] Error while getting the latest version for the extension ms-python.debugpy from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.032 [error] Error while getting the latest version for the extension ms-python.python from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.032 [error] Error while getting the latest version for the extension ms-python.vscode-pylance from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.033 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.033 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.034 [error] Error while getting the latest version for the extension ms-vscode.cpptools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.034 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.034 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.035 [error] Error while getting the latest version for the extension oracle.oracle-java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.036 [error] Error while getting the latest version for the extension pkief.material-icon-theme from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.036 [error] Error while getting the latest version for the extension redhat.java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.037 [error] Error while getting the latest version for the extension ritwickdey.liveserver from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.037 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.037 [error] Error while getting the latest version for the extension visualstudioexptteam.vscodeintellicode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.037 [error] Error while getting the latest version for the extension vscjava.vscode-gradle from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.037 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.037 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.038 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.038 [error] Error while getting the latest version for the extension vscjava.vscode-java-test from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:18.038 [error] Error while getting the latest version for the extension vscjava.vscode-maven from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Fetch timeout: 10000ms
+2025-08-13 22:11:28.031 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. Fetch timeout: 10000ms
+2025-08-13 22:11:28.031 [error] Error while getting the latest version for the extension formulahendry.code-runner. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension github.copilot. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension github.copilot-chat. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension ms-python.debugpy. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension ms-python.python. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension ms-python.vscode-pylance. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs. Fetch timeout: 10000ms
+2025-08-13 22:11:28.032 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools. Fetch timeout: 10000ms
+2025-08-13 22:11:28.033 [error] Error while getting the latest version for the extension ms-vscode.cpptools. Fetch timeout: 10000ms
+2025-08-13 22:11:28.033 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack. Fetch timeout: 10000ms
+2025-08-13 22:11:28.033 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes. Fetch timeout: 10000ms
+2025-08-13 22:11:28.033 [error] Error while getting the latest version for the extension oracle.oracle-java. Fetch timeout: 10000ms
+2025-08-13 22:11:28.034 [error] Error while getting the latest version for the extension pkief.material-icon-theme. Fetch timeout: 10000ms
+2025-08-13 22:11:28.034 [error] Error while getting the latest version for the extension redhat.java. Fetch timeout: 10000ms
+2025-08-13 22:11:28.034 [error] Error while getting the latest version for the extension ritwickdey.liveserver. Fetch timeout: 10000ms
+2025-08-13 22:11:28.035 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples. Fetch timeout: 10000ms
+2025-08-13 22:11:28.035 [error] Error while getting the latest version for the extension visualstudioexptteam.vscodeintellicode. Fetch timeout: 10000ms
+2025-08-13 22:11:28.035 [error] Error while getting the latest version for the extension vscjava.vscode-gradle. Fetch timeout: 10000ms
+2025-08-13 22:11:28.036 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug. Fetch timeout: 10000ms
+2025-08-13 22:11:28.036 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency. Fetch timeout: 10000ms
+2025-08-13 22:11:28.036 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack. Fetch timeout: 10000ms
+2025-08-13 22:11:28.036 [error] Error while getting the latest version for the extension vscjava.vscode-java-test. Fetch timeout: 10000ms
+2025-08-13 22:11:28.037 [error] Error while getting the latest version for the extension vscjava.vscode-maven. Fetch timeout: 10000ms
+2025-08-13 22:12:53.636 [warning] Failed to fetch chat participant registry Failed to fetch
+2025-08-13 22:12:55.870 [info] [perf] Render performance baseline is 13ms
+2025-08-13 22:13:00.830 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-08-13 22:13:00.830 [error] Failed to fetch entitlements Failed to fetch
+2025-08-13 22:13:00.831 [error] Failed to fetch token entitlements Failed to fetch
+2025-08-13 22:13:00.831 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-08-13 22:13:00.833 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo ENOTFOUND api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'ENOTFOUND',
+  errno: -3008,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:13:00.833 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo ENOTFOUND api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'ENOTFOUND',
+  errno: -3008,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:13:00.834 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo ENOTFOUND api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'ENOTFOUND',
+  errno: -3008,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:13:00.835 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo ENOTFOUND api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'ENOTFOUND',
+  errno: -3008,
+  erroredSysCall: 'getaddrinfo'
+}
+2025-08-13 22:13:00.835 [error] [Extension Host] [inlineCompletionItemProvider] provideInlineCompletionItems: FetchError: getaddrinfo ENOTFOUND api.github.com
+    at fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:99:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at cachingFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:288:16)
+    at MT.fetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/helix.ts:79:22)
+    at apiFetch (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/network/github.ts:31:22)
+    at fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:228:16)
+    at authFromGitHubSession (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotToken.ts:149:22)
+    at BK.fetchCopilotToken (/home/nghia/.vscode/extensions/github.copilot-1.350.0/lib/src/auth/copilotTokenManager.ts:88:29) {
+  type: 'system',
+  _name: 'FetchError',
+  code: 'ENOTFOUND',
+  errno: -3008,
+  erroredSysCall: 'getaddrinfo'
+}
